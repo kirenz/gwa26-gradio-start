@@ -1,6 +1,6 @@
 # Startprojekt: der Agent als App mit Gradio
 
-Generative AI & Web Analytics, Termin 11. Das Projekt enthält einen fertigen Agenten für die Rösterei Morgenrot (erfundenes Beispiel) den Ordner `gradio_lernen` mit drei leeren Lerndateien und die leere Datei `app.py`. Den Code für alle vier Dateien holen Sie aus den Folien. Im Termin entsteht daraus eine App im Browser.
+Generative AI & Web Analytics, Termin 11. Das Projekt enthält einen fertigen Agenten für die Rösterei Morgenrot (erfundenes Beispiel), den Ordner `gradio_lernen` mit drei leeren Lerndateien und die leere Datei `app.py`. Den Code für alle vier Dateien holen Sie aus den Folien. Im Termin entsteht daraus eine App im Browser.
 
 ## Inhalt
 
