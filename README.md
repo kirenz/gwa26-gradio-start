@@ -24,48 +24,23 @@ Voraussetzungen: ein GitHub-Konto, Git, uv und eine IDE (Antigravity oder VS Cod
 1. Oben rechts auf dieser Seite **Use this template**, dann **Create a new repository** wählen.
 2. Als Namen `gwa26-gradio-<nachname>` eingeben, **Private** wählen und **Create repository** klicken.
 3. Im neuen Repository **Code** klicken und die HTTPS-Adresse kopieren.
-4. In der IDE ein Terminal öffnen und in den Ordner Dokumente wechseln.
-
-   Mac:
-
-   ```bash
-   cd ~/Documents
-   ```
-
-   Windows (PowerShell):
-
-   ```powershell
-   cd ([Environment]::GetFolderPath("MyDocuments"))
-   ```
-
-5. Das eigene Repository klonen (Adresse aus Schritt 3 einfügen):
-
-   ```bash
-   git clone https://github.com/<konto>/gwa26-gradio-<nachname>.git
-   ```
-
-6. In der IDE **File → Open Folder** wählen und den neuen Ordner öffnen. Das Terminal der IDE steht danach in diesem Ordner.
-7. Alle Pakete installieren:
+4. In der IDE die Befehlspalette öffnen: `Strg + Shift + P`, auf dem Mac `Cmd + Shift + P`. `Git: Clone` eintippen, Enter, die Adresse einfügen, Enter.
+5. Im Dialog den Ordner **Dokumente** wählen und **Select as Repository Destination** klicken.
+6. Auf die Frage unten rechts **Open** klicken. Die IDE öffnet den Projektordner.
+7. Über die Befehlspalette **Terminal: Create New Terminal** wählen. Das Terminal startet im Projektordner. Alle Pakete installieren:
 
    ```bash
    uv sync
    ```
 
-8. Die Vorlage für den Schlüssel kopieren.
+8. Im Explorer Rechtsklick auf `my_agent`, **New File**, Name `.env`. Diese zwei Zeilen einfügen:
 
-   Mac:
-
-   ```bash
-   cp my_agent/.env.example my_agent/.env
+   ```text
+   GOOGLE_GENAI_USE_VERTEXAI=FALSE
+   GOOGLE_API_KEY=hier-Ihren-Schluessel-einfuegen
    ```
 
-   Windows (PowerShell):
-
-   ```powershell
-   copy my_agent\.env.example my_agent\.env
-   ```
-
-9. `my_agent/.env` öffnen und den eigenen Gemini-Schlüssel aus [Google AI Studio](https://aistudio.google.com/apikey) eintragen. Speichern.
+9. Den Platzhalter durch den eigenen Gemini-Schlüssel aus [Google AI Studio](https://aistudio.google.com/apikey) ersetzen. Speichern.
 
 **Prüfen:** Dieser Befehl gibt eine Versionsnummer aus, zum Beispiel `6.33.1`:
 
