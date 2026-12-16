@@ -33,14 +33,37 @@ Voraussetzungen: ein GitHub-Konto, Git, uv und VS Code sind eingerichtet. In der
    uv sync
    ```
 
-8. Im Explorer Rechtsklick auf `my_agent`, **New File**, Name `.env`. Diese zwei Zeilen einfügen:
+8. Die Python-Umgebung des Projekts im Terminal aktivieren.
+
+   Mac:
+
+   ```bash
+   source .venv/bin/activate
+   ```
+
+   Windows (PowerShell):
+
+   ```powershell
+   .venv\Scripts\Activate.ps1
+   ```
+
+   Meldet Windows `running scripts is disabled`, zuerst diesen Befehl ausführen und dann erneut aktivieren:
+
+   ```powershell
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+   ```
+
+   Danach steht `(gwa26-gradio)` vor der Eingabezeile.
+
+9. In der Befehlspalette **Python: Select Interpreter** wählen und den Eintrag mit `.venv` anklicken. Neue Terminals nutzen die Umgebung dann selbst.
+10. Im Explorer Rechtsklick auf `my_agent`, **New File**, Name `.env`. Diese zwei Zeilen einfügen:
 
    ```text
    GOOGLE_GENAI_USE_VERTEXAI=FALSE
    GOOGLE_API_KEY=hier-Ihren-Schluessel-einfuegen
    ```
 
-9. Den Platzhalter durch den eigenen Gemini-Schlüssel aus [Google AI Studio](https://aistudio.google.com/apikey) ersetzen. Speichern.
+11. Den Platzhalter durch den eigenen Gemini-Schlüssel aus [Google AI Studio](https://aistudio.google.com/apikey) ersetzen. Speichern.
 
 **Prüfen:** Dieser Befehl gibt eine Versionsnummer aus, zum Beispiel `6.33.1`:
 
