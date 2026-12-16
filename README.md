@@ -56,6 +56,13 @@ Voraussetzungen: ein GitHub-Konto, Git, uv und VS Code sind eingerichtet. In der
    Danach steht `(gwa26-gradio)` vor der Eingabezeile.
 
 9. In der Befehlspalette **Python: Select Interpreter** wählen und den Eintrag mit `.venv` anklicken. Neue Terminals nutzen die Umgebung dann selbst.
+
+   **Prüfen:** Dieser Befehl gibt eine Versionsnummer aus, zum Beispiel `6.33.1`:
+
+   ```bash
+   uv run python -c "import gradio; print(gradio.__version__)"
+   ```
+
 10. Im Explorer Rechtsklick auf `my_agent`, **New File**, Name `.env`. Diese zwei Zeilen einfügen:
 
    ```text
@@ -65,12 +72,19 @@ Voraussetzungen: ein GitHub-Konto, Git, uv und VS Code sind eingerichtet. In der
 
 11. Den Platzhalter durch den eigenen Gemini-Schlüssel aus [Google AI Studio](https://aistudio.google.com/apikey) ersetzen. Speichern.
 
-**Prüfen:** Dieser Befehl gibt eine Versionsnummer aus, zum Beispiel `6.33.1`:
+## Die Apps starten
+
+Im Terminal von VS Code, im Projektordner. Die Adresse ist jeweils http://127.0.0.1:7860, beenden mit `Strg + C` (Mac: `control + C`).
 
 ```bash
-uv run python -c "import gradio; print(gradio.__version__)"
+uv run gradio gradio_lernen/hallo.py
+uv run gradio gradio_lernen/kennzahlen.py
+uv run gradio gradio_lernen/chat.py
+uv run gradio app.py
 ```
 
-Der Agent antwortet in `uv run adk web` auf die Frage „Welcher Kanal ist günstiger je Reservierung?“.
+Jede Zeile startet eine App, also immer nur eine davon ausführen.
+
+Optional: `uv run adk web` öffnet denselben Agenten in der Testoberfläche von ADK. Er antwortet dort auf die Frage „Welcher Kanal ist günstiger je Reservierung?“.
 
 > **Warnung:** Die Datei `my_agent/.env` enthält den Schlüssel. Sie steht in `.gitignore` und kommt nie in ein Commit.
