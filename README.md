@@ -58,12 +58,6 @@ Voraussetzungen: ein GitHub-Konto, Git, uv und VS Code sind eingerichtet. In der
 
 9. In der Befehlspalette **Python: Select Interpreter** wählen und den Eintrag mit `.venv` anklicken. Neue Terminals nutzen die Umgebung dann selbst.
 
-   **Prüfen:** Dieser Befehl gibt eine Versionsnummer aus, zum Beispiel `6.33.1`:
-
-   ```bash
-   uv run python -c "import gradio; print(gradio.__version__)"
-   ```
-
 10. Im Explorer Rechtsklick auf `my_agent`, **New File**, Name `.env`. Diese zwei Zeilen einfügen:
 
    ```text
