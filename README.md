@@ -50,7 +50,7 @@ Voraussetzungen: ein GitHub-Konto, Git, uv und VS Code sind eingerichtet. In der
    Meldet Windows `running scripts is disabled`, zuerst diesen Befehl ausführen und dann erneut aktivieren:
 
    ```powershell
-   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+   Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force
    ```
 
    Danach steht `(gwa26-gradio)` vor der Eingabezeile.
